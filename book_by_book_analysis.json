@@ -1,0 +1,1557 @@
+{
+  "analysis_type": "Book-by-Book Chronological",
+  "total_books": 66,
+  "time_span": "-1400 to 95 (1495 years)",
+  "books_analyzed": [
+    {
+      "name": "Genesis",
+      "order": 1,
+      "year": -1400,
+      "author": "Moses",
+      "moral_scores": {
+        "love": 0.0013555647122132383,
+        "justice": 0.01856086011572487,
+        "law": 0.0317325834198043,
+        "mercy": 0.00027636602014419757,
+        "punishment": 0.016752240789959797,
+        "forgiveness": 0.0004764816398187499,
+        "grace": 0,
+        "peace": 0.00337045805936568,
+        "faith": 0.007351752695594474
+      },
+      "love_justice_ratio": 0.069299852061388,
+      "moral_positivity": 0.0021084123721761857,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Exodus",
+      "order": 2,
+      "year": -1400,
+      "author": "Moses",
+      "moral_scores": {
+        "love": 0.0015189490894691401,
+        "justice": 0.017235752011755513,
+        "law": 0.03258886252355887,
+        "mercy": 0.0014359781511207638,
+        "punishment": 0.011782239162233943,
+        "forgiveness": 0.0007294104456909195,
+        "grace": 0,
+        "peace": 0.002691789828910639,
+        "faith": 0.0038374040359157088
+      },
+      "love_justice_ratio": 0.08329511656497429,
+      "moral_positivity": 0.003684337686280823,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Leviticus",
+      "order": 3,
+      "year": -1400,
+      "author": "Moses",
+      "moral_scores": {
+        "love": 0.004617105297491852,
+        "justice": 0.03000562863115337,
+        "law": 0.049018400920662474,
+        "mercy": 0.0018564231708955,
+        "punishment": 0.01557613862786143,
+        "forgiveness": 0.0003061797602010255,
+        "grace": 0,
+        "peace": 0.0023181127101359685,
+        "faith": 0.006069343504842363
+      },
+      "love_justice_ratio": 0.14891184282755507,
+      "moral_positivity": 0.006779708228588378,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Numbers",
+      "order": 4,
+      "year": -1400,
+      "author": "Moses",
+      "moral_scores": {
+        "love": 0.0027907456349275757,
+        "justice": 0.01823377773523447,
+        "law": 0.029550072823013127,
+        "mercy": 0.0011268838193850802,
+        "punishment": 0.012415537210609248,
+        "forgiveness": 0.00020818203995608226,
+        "grace": 0,
+        "peace": 0.003935520476209877,
+        "faith": 0.008038777898325404
+      },
+      "love_justice_ratio": 0.14509607386255652,
+      "moral_positivity": 0.004125811494268738,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Deuteronomy",
+      "order": 5,
+      "year": -1400,
+      "author": "Moses",
+      "moral_scores": {
+        "love": 0.0022434256634329517,
+        "justice": 0.025141294728392376,
+        "law": 0.05449448831714699,
+        "mercy": 0.0013415248870488606,
+        "punishment": 0.014979664125533004,
+        "forgiveness": 0.00012360924181965748,
+        "grace": 0,
+        "peace": 0.003594544268106316,
+        "faith": 0.013193924846862288
+      },
+      "love_justice_ratio": 0.0858192253575084,
+      "moral_positivity": 0.0037085597923014694,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Joshua",
+      "order": 6,
+      "year": -1200,
+      "author": "Joshua",
+      "moral_scores": {
+        "love": 0.0014865746457032507,
+        "justice": 0.0172439321463063,
+        "law": 0.02362471383708051,
+        "mercy": 0.0013351153584174598,
+        "punishment": 0.013194718838287711,
+        "forgiveness": 0.000614060985288818,
+        "grace": 0,
+        "peace": 0.003363520864437695,
+        "faith": 0.00677391162331382
+      },
+      "love_justice_ratio": 0.08148323693498417,
+      "moral_positivity": 0.0034357509894095287,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Judges",
+      "order": 7,
+      "year": -1100,
+      "author": "Samuel",
+      "moral_scores": {
+        "love": 0.0002659820972893563,
+        "justice": 0.01554436091838173,
+        "law": 0.02160620257346642,
+        "mercy": 0.0011568451384888513,
+        "punishment": 0.01836231583578442,
+        "forgiveness": 0.0006123116921170885,
+        "grace": 0,
+        "peace": 0.0029501519796302617,
+        "faith": 0.008008151775574889
+      },
+      "love_justice_ratio": 0.01607690370160113,
+      "moral_positivity": 0.0020351389278952963,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Ruth",
+      "order": 8,
+      "year": -1100,
+      "author": "Samuel",
+      "moral_scores": {
+        "love": 0,
+        "justice": 0.01799811704745756,
+        "law": 0.023967625323324023,
+        "mercy": 0.0010930572038985466,
+        "punishment": 0.01624879518065634,
+        "forgiveness": 0.0007759893618232114,
+        "grace": 0,
+        "peace": 0.0032737953354941974,
+        "faith": 0.006827185766771935
+      },
+      "love_justice_ratio": 0.0,
+      "moral_positivity": 0.0018690465657217581,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "1 Samuel",
+      "order": 9,
+      "year": -1050,
+      "author": "Samuel",
+      "moral_scores": {
+        "love": 0.0017501975233927592,
+        "justice": 0.023847047472122206,
+        "law": 0.023805736741930324,
+        "mercy": 0.001279130586726293,
+        "punishment": 0.01222562846458911,
+        "forgiveness": 0.0006555432513310255,
+        "grace": 0,
+        "peace": 0.0018710550808311412,
+        "faith": 0.0071389486837054525
+      },
+      "love_justice_ratio": 0.07043885296055553,
+      "moral_positivity": 0.003684871361450078,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "2 Samuel",
+      "order": 10,
+      "year": -1000,
+      "author": "Nathan/Gad",
+      "moral_scores": {
+        "love": 0,
+        "justice": 0.012748334989066978,
+        "law": 0.027053653188056664,
+        "mercy": 0.0006191706548663335,
+        "punishment": 0.01647541052689584,
+        "forgiveness": 0.0004686195918536088,
+        "grace": 0,
+        "peace": 0.0040216389942169,
+        "faith": 0.0065416476145480525
+      },
+      "love_justice_ratio": 0.0,
+      "moral_positivity": 0.0010877902467199424,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Psalms",
+      "order": 11,
+      "year": -1000,
+      "author": "David & Others",
+      "moral_scores": {
+        "love": 0.004198238417409661,
+        "justice": 0.017518033898800682,
+        "law": 0.03070794889093312,
+        "mercy": 0,
+        "punishment": 0.015769802402940437,
+        "forgiveness": 0.0005059682531871302,
+        "grace": 0,
+        "peace": 0.0020680777939780823,
+        "faith": 0.01041277703754767
+      },
+      "love_justice_ratio": 0.2267108074406084,
+      "moral_positivity": 0.004704206670596791,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "1 Kings",
+      "order": 12,
+      "year": -950,
+      "author": "Unknown",
+      "moral_scores": {
+        "love": 0.006359347058732822,
+        "justice": 0.010906617506020322,
+        "law": 0.011799271860177674,
+        "mercy": 0.011323303931084114,
+        "punishment": 0.007430683566006827,
+        "forgiveness": 0.0025664093170356195,
+        "grace": 0.001190213866166836,
+        "peace": 0.007164658470638701,
+        "faith": 0.010733604131082937
+      },
+      "love_justice_ratio": 0.5341019021999621,
+      "moral_positivity": 0.02143927417301939,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "2 Kings",
+      "order": 13,
+      "year": -850,
+      "author": "Jeremiah?",
+      "moral_scores": {
+        "love": 0.006641911332516666,
+        "justice": 0.014238328660948466,
+        "law": 0.011047456945355852,
+        "mercy": 0.01286194056219328,
+        "punishment": 0.00788167744507132,
+        "forgiveness": 0.0037639847109988247,
+        "grace": 0.0008538588533847521,
+        "peace": 0.0032106051028303753,
+        "faith": 0.012878197478540365
+      },
+      "love_justice_ratio": 0.43586875439548756,
+      "moral_positivity": 0.024121695459093522,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Proverbs",
+      "order": 14,
+      "year": -900,
+      "author": "Solomon",
+      "moral_scores": {
+        "love": 0.014068658155346844,
+        "justice": 0.011880002506891455,
+        "law": 0.008584179271680814,
+        "mercy": 0.006408312216716075,
+        "punishment": 0.011384481712984286,
+        "forgiveness": 0.004940197251980944,
+        "grace": 0.0005483812750510685,
+        "peace": 0.008790873420818975,
+        "faith": 0.02285041737307887
+      },
+      "love_justice_ratio": 1.0922869112656926,
+      "moral_positivity": 0.025965548899094932,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Song of Solomon",
+      "order": 15,
+      "year": -950,
+      "author": "Solomon",
+      "moral_scores": {
+        "love": 0.007082120010094493,
+        "justice": 0.017297321328738433,
+        "law": 0.00994897652887165,
+        "mercy": 0.005916998723342567,
+        "punishment": 0.008963036626589403,
+        "forgiveness": 0.003611465962101358,
+        "grace": 0.0009878723223786913,
+        "peace": 0.0066598058627033545,
+        "faith": 0.008024329146774927
+      },
+      "love_justice_ratio": 0.3870577492111405,
+      "moral_positivity": 0.017598457017917107,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Joel",
+      "order": 16,
+      "year": -835,
+      "author": "Joel",
+      "moral_scores": {
+        "love": 0.00968269605948323,
+        "justice": 0.011417565597542523,
+        "law": 0.016473713252410642,
+        "mercy": 0.012615907377267187,
+        "punishment": 0.008741999698345966,
+        "forgiveness": 0.0024638219451363977,
+        "grace": 0.0012790595785934719,
+        "peace": 0.007049311664431265,
+        "faith": 0.010723444054192966
+      },
+      "love_justice_ratio": 0.7797579955123786,
+      "moral_positivity": 0.026041484960480286,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Jonah",
+      "order": 17,
+      "year": -800,
+      "author": "Jonah",
+      "moral_scores": {
+        "love": 0.010892119192925202,
+        "justice": 0.016417599277867914,
+        "law": 0.014589825150536336,
+        "mercy": 0.011970643758265852,
+        "punishment": 0.0066372594991381244,
+        "forgiveness": 0.0019320957033909603,
+        "grace": 0.0008834254663044281,
+        "peace": 0.008354883627294361,
+        "faith": 0.009505895016634312
+      },
+      "love_justice_ratio": 0.6253513483207489,
+      "moral_positivity": 0.025678284120886446,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Amos",
+      "order": 18,
+      "year": -760,
+      "author": "Amos",
+      "moral_scores": {
+        "love": 0.010687541922811171,
+        "justice": 0.016602481395528598,
+        "law": 0.008146434193732028,
+        "mercy": 0.01023466778134542,
+        "punishment": 0.002869958316050698,
+        "forgiveness": 0.003242683882420085,
+        "grace": 0.001482170573801205,
+        "peace": 0.004738734109835357,
+        "faith": 0.009893630203600024
+      },
+      "love_justice_ratio": 0.6071610974987897,
+      "moral_positivity": 0.025647064160377882,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Hosea",
+      "order": 19,
+      "year": -750,
+      "author": "Hosea",
+      "moral_scores": {
+        "love": 0.006873806809471599,
+        "justice": 0.016278226208359392,
+        "law": 0.010726868959159919,
+        "mercy": 0.00636301704202822,
+        "punishment": 0.008521376624390386,
+        "forgiveness": 0.0033745335489901336,
+        "grace": 0.0002745156112658371,
+        "peace": 0.00664957339036613,
+        "faith": 0.014710417913754461
+      },
+      "love_justice_ratio": 0.39783058321958864,
+      "moral_positivity": 0.01688587301175579,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Micah",
+      "order": 20,
+      "year": -735,
+      "author": "Micah",
+      "moral_scores": {
+        "love": 0.006810234002221104,
+        "justice": 0.012097983649680509,
+        "law": 0.01600124043653425,
+        "mercy": 0.00752323450837186,
+        "punishment": 0.011004298026702166,
+        "forgiveness": 0.0016383532465149425,
+        "grace": 0.0007716307917876662,
+        "peace": 0.008112007277078106,
+        "faith": 0.013022609115809717
+      },
+      "love_justice_ratio": 0.519945220910947,
+      "moral_positivity": 0.016743452548895574,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Isaiah",
+      "order": 21,
+      "year": -700,
+      "author": "Isaiah",
+      "moral_scores": {
+        "love": 0.012336091408416452,
+        "justice": 0.012788003219409644,
+        "law": 0.014493081755615329,
+        "mercy": 0.010522100347525704,
+        "punishment": 0.007327974566844762,
+        "forgiveness": 0.0023543194635634933,
+        "grace": 0.00018525503585183924,
+        "peace": 0.011836818499349935,
+        "faith": 0.013468366864027921
+      },
+      "love_justice_ratio": 0.8946974563402113,
+      "moral_positivity": 0.025397766255357487,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Nahum",
+      "order": 22,
+      "year": -650,
+      "author": "Nahum",
+      "moral_scores": {
+        "love": 0.009135153391714128,
+        "justice": 0.015061986809118574,
+        "law": 0.010969808378834212,
+        "mercy": 0.009975461608367155,
+        "punishment": 0.008942737708598972,
+        "forgiveness": 0.005142702629284628,
+        "grace": 0.0008149225933343097,
+        "peace": 0.0051280852187033776,
+        "faith": 0.010738907607531881
+      },
+      "love_justice_ratio": 0.5687436741342606,
+      "moral_positivity": 0.025068240222700218,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Zephaniah",
+      "order": 23,
+      "year": -630,
+      "author": "Zephaniah",
+      "moral_scores": {
+        "love": 0.009310263328872987,
+        "justice": 0.009618598119610864,
+        "law": 0.010765578591148005,
+        "mercy": 0.00692918795877668,
+        "punishment": 0.007556637520571058,
+        "forgiveness": 0.0032907167719497562,
+        "grace": 0.0005350863873827812,
+        "peace": 0.006544077428008968,
+        "faith": 0.0119647539619512
+      },
+      "love_justice_ratio": 0.8767883692366519,
+      "moral_positivity": 0.020065254446982206,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Habakkuk",
+      "order": 24,
+      "year": -608,
+      "author": "Habakkuk",
+      "moral_scores": {
+        "love": 0.0068123087343327894,
+        "justice": 0.014541181598487713,
+        "law": 0.010743861768433931,
+        "mercy": 0.006588123657868461,
+        "punishment": 0.007526855879559592,
+        "forgiveness": 0.0041148688105985655,
+        "grace": 0.001102181949936017,
+        "peace": 0.007559805773289745,
+        "faith": 0.011999725593381121
+      },
+      "love_justice_ratio": 0.43833917589610333,
+      "moral_positivity": 0.01861748315273583,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Jeremiah",
+      "order": 25,
+      "year": -600,
+      "author": "Jeremiah",
+      "moral_scores": {
+        "love": 0.007749015022886046,
+        "justice": 0.025695739040809087,
+        "law": 0.01325298308408491,
+        "mercy": 0.018408698595767034,
+        "punishment": 0.004403959755161996,
+        "forgiveness": 0.0025327614640580152,
+        "grace": 0.0016742837441684948,
+        "peace": 0.0054953132888017975,
+        "faith": 0.013537981853065586
+      },
+      "love_justice_ratio": 0.29027160518164813,
+      "moral_positivity": 0.03036475882687959,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Lamentations",
+      "order": 26,
+      "year": -586,
+      "author": "Jeremiah",
+      "moral_scores": {
+        "love": 0.008241528006722452,
+        "justice": 0.015194598318157953,
+        "law": 0.009291530951015644,
+        "mercy": 0.009800620852567143,
+        "punishment": 0.008772034666450643,
+        "forgiveness": 0.003603724292367888,
+        "grace": 0.0004780588259084414,
+        "peace": 0.009223069972527887,
+        "faith": 0.013908220646427402
+      },
+      "love_justice_ratio": 0.5089059848728549,
+      "moral_positivity": 0.022123931977565927,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "Obadiah",
+      "order": 27,
+      "year": -586,
+      "author": "Obadiah",
+      "moral_scores": {
+        "love": 0.010055088741058597,
+        "justice": 0.012629799764509994,
+        "law": 0.013967216346951026,
+        "mercy": 0.008361096574752501,
+        "punishment": 0.010814368977954708,
+        "forgiveness": 0.0017157130924652813,
+        "grace": 0.0015547045238305645,
+        "peace": 0.007767357344992592,
+        "faith": 0.013770274992275046
+      },
+      "love_justice_ratio": 0.7377282802965732,
+      "moral_positivity": 0.021686602932106946,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Ezekiel",
+      "order": 28,
+      "year": -580,
+      "author": "Ezekiel",
+      "moral_scores": {
+        "love": 0.008401513567098288,
+        "justice": 0.012064062949474263,
+        "law": 0.011128450308776443,
+        "mercy": 0.012475714999179247,
+        "punishment": 0.005200583784845159,
+        "forgiveness": 0.004635812132563083,
+        "grace": 0.0013118172495112008,
+        "peace": 0.007932543548179594,
+        "faith": 0.013110338793618833
+      },
+      "love_justice_ratio": 0.6431011240217875,
+      "moral_positivity": 0.026824857948351818,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Daniel",
+      "order": 29,
+      "year": -550,
+      "author": "Daniel",
+      "moral_scores": {
+        "love": 0.00904350701225347,
+        "justice": 0.01215472056594748,
+        "law": 0.012682812101701349,
+        "mercy": 0.00519377107542009,
+        "punishment": 0.007103536686243587,
+        "forgiveness": 0.005218263863528628,
+        "grace": 0.0001380556559680247,
+        "peace": 0.00693128133480641,
+        "faith": 0.004862918532901259
+      },
+      "love_justice_ratio": 0.6874723766967453,
+      "moral_positivity": 0.01959359760717021,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Haggai",
+      "order": 30,
+      "year": -520,
+      "author": "Haggai",
+      "moral_scores": {
+        "love": 0.006394560358342941,
+        "justice": 0.01206951886118961,
+        "law": 0.011361073459868962,
+        "mercy": 0.0075545255696249335,
+        "punishment": 0.0077796026775135176,
+        "forgiveness": 0.002269047650109388,
+        "grace": 7.666234444546383e-05,
+        "peace": 0.006560760787524389,
+        "faith": 0.018428483507886544
+      },
+      "love_justice_ratio": 0.489272820695168,
+      "moral_positivity": 0.016294795922522726,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Zechariah",
+      "order": 31,
+      "year": -520,
+      "author": "Zechariah",
+      "moral_scores": {
+        "love": 0.009242747721388639,
+        "justice": 0.008575482738529936,
+        "law": 0.015501397262763042,
+        "mercy": 0.008751009721793074,
+        "punishment": 0.007735938311818277,
+        "forgiveness": 0.0042935094100789335,
+        "grace": 0.001759215217177656,
+        "peace": 0.005986480256077302,
+        "faith": 0.013884504994205996
+      },
+      "love_justice_ratio": 0.9652513584717318,
+      "moral_positivity": 0.024046482070438302,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "Esther",
+      "order": 32,
+      "year": -470,
+      "author": "Mordecai?",
+      "moral_scores": {
+        "love": 0.006586475676470682,
+        "justice": 0.014590385021870413,
+        "law": 0.006054841053007405,
+        "mercy": 0.006568318625061373,
+        "punishment": 0.005191191994755148,
+        "forgiveness": 0.003408428845135231,
+        "grace": 0.0019031474225628833,
+        "peace": 0.0050347082489345775,
+        "faith": 0.015193962498071218
+      },
+      "love_justice_ratio": 0.42247036665426035,
+      "moral_positivity": 0.018466370569230173,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Ezra",
+      "order": 33,
+      "year": -450,
+      "author": "Ezra",
+      "moral_scores": {
+        "love": 0.006700110997529718,
+        "justice": 0.00952436885297147,
+        "law": 0.009974776343702366,
+        "mercy": 0.006670774075498356,
+        "punishment": 0.0032810658511345393,
+        "forgiveness": 0.0004946655627377033,
+        "grace": 0.001226214093395243,
+        "peace": 0.0069727215744404105,
+        "faith": 0.018723208140094583
+      },
+      "love_justice_ratio": 0.6366282948775589,
+      "moral_positivity": 0.01509176472916102,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Nehemiah",
+      "order": 34,
+      "year": -430,
+      "author": "Nehemiah",
+      "moral_scores": {
+        "love": 0.005426764921296476,
+        "justice": 0.008143220072237837,
+        "law": 0.009359768326359572,
+        "mercy": 0.009302083324391615,
+        "punishment": 0.008939060632852882,
+        "forgiveness": 0.0034281489723186737,
+        "grace": 0.0002910599234512682,
+        "peace": 0.004478895008478676,
+        "faith": 0.016625041975014136
+      },
+      "love_justice_ratio": 0.5935288529009731,
+      "moral_positivity": 0.01844805714145803,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Malachi",
+      "order": 35,
+      "year": -430,
+      "author": "Malachi",
+      "moral_scores": {
+        "love": 0.004807659333213655,
+        "justice": 0.015353573242160518,
+        "law": 0.009316597722283364,
+        "mercy": 0.005959033196228298,
+        "punishment": 0.006523992506679168,
+        "forgiveness": 0.0019341875461173486,
+        "grace": 0.0007854007184143806,
+        "peace": 0.0018029608319780413,
+        "faith": 0.01116265937718973
+      },
+      "love_justice_ratio": 0.29398219349513255,
+      "moral_positivity": 0.013486280793973682,
+      "dominant_theme": "justice"
+    },
+    {
+      "name": "1 Chronicles",
+      "order": 36,
+      "year": -425,
+      "author": "Ezra?",
+      "moral_scores": {
+        "love": 0.0036946861164391786,
+        "justice": 0.00827797327808772,
+        "law": 0.013490900269102346,
+        "mercy": 0.009862004398568883,
+        "punishment": 0.00904213424154937,
+        "forgiveness": 0.0032003234727364517,
+        "grace": 0.00020960298310239078,
+        "peace": 0.004814479034699824,
+        "faith": 0.011047599581630608
+      },
+      "love_justice_ratio": 0.3982212500185912,
+      "moral_positivity": 0.016966616970846903,
+      "dominant_theme": "law"
+    },
+    {
+      "name": "2 Chronicles",
+      "order": 37,
+      "year": -425,
+      "author": "Ezra?",
+      "moral_scores": {
+        "love": 0.005540058980313655,
+        "justice": 0.011189951445100276,
+        "law": 0.006128594066595516,
+        "mercy": 0.004666475890224331,
+        "punishment": 0.006362374759924092,
+        "forgiveness": 0.002239866304197926,
+        "grace": 0.0004142492731385826,
+        "peace": 0.004380319623345922,
+        "faith": 0.015096287624219376
+      },
+      "love_justice_ratio": 0.454477526449908,
+      "moral_positivity": 0.012860650447874494,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Job",
+      "order": 38,
+      "year": -400,
+      "author": "Unknown",
+      "moral_scores": {
+        "love": 0.007822286572759258,
+        "justice": 0.013138897068811379,
+        "law": 0.00776400703793332,
+        "mercy": 0.005458873824955231,
+        "punishment": 0.005258430856289828,
+        "forgiveness": 0.004064774138975565,
+        "grace": 0.00029240917753742024,
+        "peace": 0.0037859011485907768,
+        "faith": 0.016257956970257705
+      },
+      "love_justice_ratio": 0.5532458815344399,
+      "moral_positivity": 0.017638343714227473,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Ecclesiastes",
+      "order": 39,
+      "year": -300,
+      "author": "Solomon?",
+      "moral_scores": {
+        "love": 0.004695868702933329,
+        "justice": 0.011089792167254545,
+        "law": 0.005282832368692158,
+        "mercy": 0.003924346386912612,
+        "punishment": 0.0031400965882157276,
+        "forgiveness": 0.0020592571664892804,
+        "grace": 0.0021701971416683724,
+        "peace": 0.004466458343150898,
+        "faith": 0.015924548587358176
+      },
+      "love_justice_ratio": 0.38841599904853513,
+      "moral_positivity": 0.012849669398003593,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "James",
+      "order": 40,
+      "year": 45,
+      "author": "James",
+      "moral_scores": {
+        "love": 0.02799507574816608,
+        "justice": 0.0032245335411315128,
+        "law": 0.0036795470334845285,
+        "mercy": 0.01952058292322791,
+        "punishment": 0.0031169269660921363,
+        "forgiveness": 0.027363043181915344,
+        "grace": 0.029145539611664512,
+        "peace": 0.010446402913079574,
+        "faith": 0.025973481972260643
+      },
+      "love_justice_ratio": 6.626785058183675,
+      "moral_positivity": 0.10402424146497384,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "Mark",
+      "order": 41,
+      "year": 45,
+      "author": "Mark",
+      "moral_scores": {
+        "love": 0.019801824236461613,
+        "justice": 0.0046081987369323086,
+        "law": 0.00266021331809343,
+        "mercy": 0.01980133976984154,
+        "punishment": 0.0006550147642557784,
+        "forgiveness": 0.017906166310154327,
+        "grace": 0.029755866951267605,
+        "peace": 0.010534591960580146,
+        "faith": 0.02056981613382595
+      },
+      "love_justice_ratio": 3.530870635175321,
+      "moral_positivity": 0.08726519726772508,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "Galatians",
+      "order": 42,
+      "year": 49,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.01971552535669676,
+        "justice": 0.0026960706967776816,
+        "law": 0.0029377850976814164,
+        "mercy": 0.022534875943731075,
+        "punishment": 0.0012542857405268388,
+        "forgiveness": 0.010299816855721204,
+        "grace": 0.03822113578095596,
+        "peace": 0.013538974518209422,
+        "faith": 0.030545281721105513
+      },
+      "love_justice_ratio": 5.334185131763092,
+      "moral_positivity": 0.090771353937105,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "1 Thessalonians",
+      "order": 43,
+      "year": 50,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.025494664758480272,
+        "justice": 0.005893685035968562,
+        "law": 0.001604175278501738,
+        "mercy": 0.018703049654292092,
+        "punishment": 0.0017044793712023148,
+        "forgiveness": 0.015735974687476284,
+        "grace": 0.02688085630436937,
+        "peace": 0.014127146969510935,
+        "faith": 0.02237464388140438
+      },
+      "love_justice_ratio": 3.6982636464327925,
+      "moral_positivity": 0.08681454540461803,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "2 Thessalonians",
+      "order": 44,
+      "year": 51,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.030820409598594313,
+        "justice": 0.0042146369585945006,
+        "law": 0.00433207221997664,
+        "mercy": 0.02409210307708097,
+        "punishment": 0.0019850391676394094,
+        "forgiveness": 0.015018874020062231,
+        "grace": 0.02549316028719643,
+        "peace": 0.012100842016124744,
+        "faith": 0.02155848012263863
+      },
+      "love_justice_ratio": 5.910365351090775,
+      "moral_positivity": 0.09542454698293394,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Matthew",
+      "order": 45,
+      "year": 50,
+      "author": "Matthew",
+      "moral_scores": {
+        "love": 0.03053430620605644,
+        "justice": 0.004829271956830208,
+        "law": 0.004055585370004658,
+        "mercy": 0.01956556557001662,
+        "punishment": 0.0022531061050508694,
+        "forgiveness": 0.013791215563131507,
+        "grace": 0.007649448675387523,
+        "peace": 0.010857514815815966,
+        "faith": 0.027777073062403478
+      },
+      "love_justice_ratio": 5.238099445725658,
+      "moral_positivity": 0.0715405360145921,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "1 Corinthians",
+      "order": 46,
+      "year": 55,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.0297204701756038,
+        "justice": 0.0027555586974909647,
+        "law": 0.003794270322826255,
+        "mercy": 0.014963104134614318,
+        "punishment": 0.0009842733995809138,
+        "forgiveness": 0.017485370696482153,
+        "grace": 0.01738333391922454,
+        "peace": 0.013869518932632004,
+        "faith": 0.023836397450402762
+      },
+      "love_justice_ratio": 7.913728041438848,
+      "moral_positivity": 0.07955227892592481,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "2 Corinthians",
+      "order": 47,
+      "year": 56,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.027878104779754772,
+        "justice": 0.0027528352771532404,
+        "law": 0.0033375178371813927,
+        "mercy": 0.019052466385293124,
+        "punishment": 0.0009227081099269845,
+        "forgiveness": 0.010899150684901384,
+        "grace": 0.025395958799423825,
+        "peace": 0.01172966050474495,
+        "faith": 0.027354380580540558
+      },
+      "love_justice_ratio": 7.428544745748088,
+      "moral_positivity": 0.08322568064937311,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Romans",
+      "order": 48,
+      "year": 57,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.01756918188901933,
+        "justice": 0.006072171228614292,
+        "law": 0.003747480353063062,
+        "mercy": 0.01367052537354656,
+        "punishment": 0.00169742513683691,
+        "forgiveness": 0.018157438645178423,
+        "grace": 0.04069926480597739,
+        "peace": 0.014632776658742654,
+        "faith": 0.039685097504894136
+      },
+      "love_justice_ratio": 2.4842698686272904,
+      "moral_positivity": 0.09009641071372171,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "Luke",
+      "order": 49,
+      "year": 60,
+      "author": "Luke",
+      "moral_scores": {
+        "love": 0.0186424691049475,
+        "justice": 0.0007047040591294454,
+        "law": 0.004457398708015624,
+        "mercy": 0.027580297606531058,
+        "punishment": 0.0035674554139538983,
+        "forgiveness": 0.006442238072397011,
+        "grace": 0.029587274732153907,
+        "peace": 0.011386152030911435,
+        "faith": 0.021513172772617148
+      },
+      "love_justice_ratio": 10.935897644584596,
+      "moral_positivity": 0.08225227951602947,
+      "dominant_theme": "grace"
+    },
+    {
+      "name": "Ephesians",
+      "order": 50,
+      "year": 61,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.02508179502574499,
+        "justice": 0.0030162482246363456,
+        "law": 0.0033726372159885985,
+        "mercy": 0.014269811755502501,
+        "punishment": 0.001261671636393799,
+        "forgiveness": 0.015542257734060542,
+        "grace": 0.025137787117125932,
+        "peace": 0.012803809539902336,
+        "faith": 0.028067563436224113
+      },
+      "love_justice_ratio": 6.245080887154588,
+      "moral_positivity": 0.08003165163243396,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Philippians",
+      "order": 51,
+      "year": 61,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.02525359206319838,
+        "justice": 0.003950781562726864,
+        "law": 0.0037375706698317876,
+        "mercy": 0.01636619900030403,
+        "punishment": 0.003929294165513818,
+        "forgiveness": 0.0162869378172647,
+        "grace": 0.029920489870780095,
+        "peace": 0.015832092923432763,
+        "faith": 0.030881471984239323
+      },
+      "love_justice_ratio": 5.100930376998664,
+      "moral_positivity": 0.0878272187515472,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Colossians",
+      "order": 52,
+      "year": 61,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.022232079689387802,
+        "justice": 0.0046379956483090755,
+        "law": 0.002323100298580498,
+        "mercy": 0.01979241780429547,
+        "punishment": 0.0034535446737369766,
+        "forgiveness": 0.020111042353801147,
+        "grace": 0.016133933587512837,
+        "peace": 0.014145676672360009,
+        "faith": 0.027151630986198532
+      },
+      "love_justice_ratio": 3.9432594624395563,
+      "moral_positivity": 0.07826947343499725,
+      "dominant_theme": "faith"
+    },
+    {
+      "name": "Philemon",
+      "order": 53,
+      "year": 61,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.02163195314569913,
+        "justice": 0.004294449056114372,
+        "law": 0.0023676961931117756,
+        "mercy": 0.01971102826942843,
+        "punishment": 0.0038110651179081973,
+        "forgiveness": 0.017966358997973872,
+        "grace": 0.009467931928588505,
+        "peace": 0.012402843652412112,
+        "faith": 0.00894939428529241
+      },
+      "love_justice_ratio": 4.085779826461292,
+      "moral_positivity": 0.06877727234168994,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Acts",
+      "order": 54,
+      "year": 62,
+      "author": "Luke",
+      "moral_scores": {
+        "love": 0.028221937449020178,
+        "justice": 0.0051189598713592644,
+        "law": 0.002410923665133123,
+        "mercy": 0.015626924929427202,
+        "punishment": 0.0023890277597505443,
+        "forgiveness": 0.016478677603925105,
+        "grace": 0.016810012928369082,
+        "peace": 0.011958551368727168,
+        "faith": 0.01710329339619828
+      },
+      "love_justice_ratio": 4.6122115592091575,
+      "moral_positivity": 0.07713755291074156,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "1 Timothy",
+      "order": 55,
+      "year": 63,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.024829231467093957,
+        "justice": 0.004619334017548685,
+        "law": 0.0034008653334315557,
+        "mercy": 0.023976805148847487,
+        "punishment": 0.0023792790999608553,
+        "forgiveness": 0.0168449339382795,
+        "grace": 0.02129515535288778,
+        "peace": 0.010817230364243272,
+        "faith": 0.024787967283639783
+      },
+      "love_justice_ratio": 4.418536322908454,
+      "moral_positivity": 0.08694612590710873,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Titus",
+      "order": 56,
+      "year": 63,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.029958718361276844,
+        "justice": 0.002487800960701333,
+        "law": 0.002343808955435725,
+        "mercy": 0.01793793118896563,
+        "punishment": 0.0032036596133180246,
+        "forgiveness": 0.01738865120086045,
+        "grace": 0.022829900874980148,
+        "peace": 0.011267025609596089,
+        "faith": 0.01927325388479698
+      },
+      "love_justice_ratio": 8.589572254505226,
+      "moral_positivity": 0.08811520162608306,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "1 Peter",
+      "order": 57,
+      "year": 64,
+      "author": "Peter",
+      "moral_scores": {
+        "love": 0.03511093181619301,
+        "justice": 0.0034197041400192613,
+        "law": 0.002020666891278159,
+        "mercy": 0.012357222898238249,
+        "punishment": 0,
+        "forgiveness": 0.018437130729664318,
+        "grace": 0.021174245097751627,
+        "peace": 0.008372879369307836,
+        "faith": 0.016087285141527265
+      },
+      "love_justice_ratio": 7.944181489044194,
+      "moral_positivity": 0.0870795305418472,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "2 Timothy",
+      "order": 58,
+      "year": 66,
+      "author": "Paul",
+      "moral_scores": {
+        "love": 0.021282702967316186,
+        "justice": 0.004297265997021033,
+        "law": 0.0022184370085881265,
+        "mercy": 0.017660108998707846,
+        "punishment": 0.0020543484875546326,
+        "forgiveness": 0.016296331288568968,
+        "grace": 0.01571626501695227,
+        "peace": 0.015447241616748708,
+        "faith": 0.020498777350967803
+      },
+      "love_justice_ratio": 4.01767685052718,
+      "moral_positivity": 0.07095540827154527,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "2 Peter",
+      "order": 59,
+      "year": 67,
+      "author": "Peter",
+      "moral_scores": {
+        "love": 0.022967014705025504,
+        "justice": 0.0031988012103518824,
+        "law": 0.005011273016113205,
+        "mercy": 0.01762278364648861,
+        "punishment": 0.0011504394129231766,
+        "forgiveness": 0.008230391751241288,
+        "grace": 0.004674467870484913,
+        "peace": 0.00796012997265293,
+        "faith": 0.01180653213994845
+      },
+      "love_justice_ratio": 5.469898086244656,
+      "moral_positivity": 0.053494657973240316,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Hebrews",
+      "order": 60,
+      "year": 68,
+      "author": "Unknown",
+      "moral_scores": {
+        "love": 0.03153303997914838,
+        "justice": 0.002959303673015663,
+        "law": 0.003339101955007108,
+        "mercy": 0.01636988705441384,
+        "punishment": 0.0025874650750745405,
+        "forgiveness": 0.014408983784540415,
+        "grace": 0.010590968756769766,
+        "peace": 0.011253141087512367,
+        "faith": 0.02425368279945668
+      },
+      "love_justice_ratio": 7.964289325433521,
+      "moral_positivity": 0.0729028795748724,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Jude",
+      "order": 61,
+      "year": 68,
+      "author": "Jude",
+      "moral_scores": {
+        "love": 0.024366674176941917,
+        "justice": 0.005326400262831665,
+        "law": 0.0020281268977895774,
+        "mercy": 0.02676561305231087,
+        "punishment": 0.0037872142190375534,
+        "forgiveness": 0.008108400284059304,
+        "grace": 0.004979230098929468,
+        "peace": 0.010703455249182044,
+        "faith": 0.02310080527161987
+      },
+      "love_justice_ratio": 3.851585920052981,
+      "moral_positivity": 0.06421991761224156,
+      "dominant_theme": "mercy"
+    },
+    {
+      "name": "John",
+      "order": 62,
+      "year": 85,
+      "author": "John",
+      "moral_scores": {
+        "love": 0.05314731508589996,
+        "justice": 0.004033468786691667,
+        "law": 0.003246494414078507,
+        "mercy": 0.02183619361218333,
+        "punishment": 0.0019099173102655454,
+        "forgiveness": 0.013131657673736962,
+        "grace": 0.018287168257408237,
+        "peace": 0.013184556471010472,
+        "faith": 0.017938434986147146
+      },
+      "love_justice_ratio": 10.558785072119607,
+      "moral_positivity": 0.10640233462922849,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "1 John",
+      "order": 63,
+      "year": 90,
+      "author": "John",
+      "moral_scores": {
+        "love": 0.06719933102070502,
+        "justice": 0.0015660494017847313,
+        "law": 0.0029421811277842735,
+        "mercy": 0.018948570390074373,
+        "punishment": 0.0028718846526609196,
+        "forgiveness": 0.013523514085541257,
+        "grace": 0.03493810044331141,
+        "peace": 0.010706395656474061,
+        "faith": 0.020572595995999147
+      },
+      "love_justice_ratio": 26.187855531529024,
+      "moral_positivity": 0.13460951593963205,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "2 John",
+      "order": 64,
+      "year": 90,
+      "author": "John",
+      "moral_scores": {
+        "love": 0.035860705585505345,
+        "justice": 0.005713819538042301,
+        "law": 0.0022901175983673304,
+        "mercy": 0.014411059087187195,
+        "punishment": 0.0016010169021338499,
+        "forgiveness": 0.011727326158187968,
+        "grace": 0.021318499829631878,
+        "peace": 0.008309328771925851,
+        "faith": 0.02662991404174091
+      },
+      "love_justice_ratio": 5.341327002060299,
+      "moral_positivity": 0.08331759066051238,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "3 John",
+      "order": 65,
+      "year": 90,
+      "author": "John",
+      "moral_scores": {
+        "love": 0.03390573837112575,
+        "justice": 0.002315422665255656,
+        "law": 0.0035738086155799004,
+        "mercy": 0.015286720119735083,
+        "punishment": 0.0018257412306558081,
+        "forgiveness": 0.007071000792628995,
+        "grace": 0.018344679160593343,
+        "peace": 0.011691055832363196,
+        "faith": 0.024847303732203764
+      },
+      "love_justice_ratio": 10.226671466792077,
+      "moral_positivity": 0.07460813844408318,
+      "dominant_theme": "love"
+    },
+    {
+      "name": "Revelation",
+      "order": 66,
+      "year": 95,
+      "author": "John",
+      "moral_scores": {
+        "love": 0.010218305079559896,
+        "justice": 0.007612407600115677,
+        "law": 0.002498482877023768,
+        "mercy": 0.01549980993884924,
+        "punishment": 0.0032075525807964815,
+        "forgiveness": 0.008636937080907715,
+        "grace": 0.021224638507819228,
+        "peace": 0.016886243891256546,
+        "faith": 0.025398716240822013
+      },
+      "love_justice_ratio": 1.1864632462846567,
+      "moral_positivity": 0.05557969060713608,
+      "dominant_theme": "faith"
+    }
+  ],
+  "inflection_points": [
+    {
+      "book": "Proverbs",
+      "order": 14,
+      "year": -900,
+      "ratio_change": 0.656418156870205,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Song of Solomon",
+      "order": 15,
+      "year": -950,
+      "ratio_change": -0.7052291620545521,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Esther",
+      "order": 32,
+      "year": -470,
+      "ratio_change": -0.5427809918174715,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "James",
+      "order": 40,
+      "year": 45,
+      "ratio_change": 6.23836905913514,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Mark",
+      "order": 41,
+      "year": 45,
+      "ratio_change": -3.0959144230083537,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Galatians",
+      "order": 42,
+      "year": 49,
+      "ratio_change": 1.8033144965877708,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "1 Thessalonians",
+      "order": 43,
+      "year": 50,
+      "ratio_change": -1.6359214853302992,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "2 Thessalonians",
+      "order": 44,
+      "year": 51,
+      "ratio_change": 2.2121017046579823,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Matthew",
+      "order": 45,
+      "year": 50,
+      "ratio_change": -0.6722659053651165,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "1 Corinthians",
+      "order": 46,
+      "year": 55,
+      "ratio_change": 2.6756285957131896,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Romans",
+      "order": 48,
+      "year": 57,
+      "ratio_change": -4.944274877120797,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Luke",
+      "order": 49,
+      "year": 60,
+      "ratio_change": 8.451627775957306,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Ephesians",
+      "order": 50,
+      "year": 61,
+      "ratio_change": -4.690816757430008,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Philippians",
+      "order": 51,
+      "year": 61,
+      "ratio_change": -1.1441505101559235,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Colossians",
+      "order": 52,
+      "year": 61,
+      "ratio_change": -1.157670914559108,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "Acts",
+      "order": 54,
+      "year": 62,
+      "ratio_change": 0.5264317327478656,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Titus",
+      "order": 56,
+      "year": 63,
+      "ratio_change": 4.171035931596772,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "1 Peter",
+      "order": 57,
+      "year": 64,
+      "ratio_change": -0.6453907654610322,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "2 Timothy",
+      "order": 58,
+      "year": 66,
+      "ratio_change": -3.926504638517014,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "2 Peter",
+      "order": 59,
+      "year": 67,
+      "ratio_change": 1.4522212357174755,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Hebrews",
+      "order": 60,
+      "year": 68,
+      "ratio_change": 2.4943912391888654,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Jude",
+      "order": 61,
+      "year": 68,
+      "ratio_change": -4.11270340538054,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "John",
+      "order": 62,
+      "year": 85,
+      "ratio_change": 6.707199152066625,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "1 John",
+      "order": 63,
+      "year": 90,
+      "ratio_change": 15.629070459409418,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "2 John",
+      "order": 64,
+      "year": 90,
+      "ratio_change": -20.846528529468724,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    },
+    {
+      "book": "3 John",
+      "order": 65,
+      "year": 90,
+      "ratio_change": 4.885344464731777,
+      "type": "love_increase",
+      "description": "Major shift toward love"
+    },
+    {
+      "book": "Revelation",
+      "order": 66,
+      "year": 95,
+      "ratio_change": -9.04020822050742,
+      "type": "justice_increase",
+      "description": "Major shift toward justice"
+    }
+  ],
+  "testament_comparison": {
+    "old_testament": {
+      "avg_love": 0.006187715544076299,
+      "avg_justice": 0.01494654151178751,
+      "avg_grace": 0.0006459910922953664
+    },
+    "new_testament": {
+      "avg_love": 0.02818418880898604,
+      "avg_justice": 0.003937773289079563,
+      "avg_grace": 0.02159464128027843
+    }
+  }
+}

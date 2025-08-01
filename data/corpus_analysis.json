@@ -1,0 +1,90 @@
+{
+  "cultural_analysis": {
+    "OT": {
+      "corpus_name": "OT",
+      "cultural_similarities": {
+        "Bible": 0.39565736055374146,
+        "Holy Bible": 0.43476569652557373,
+        "Scripture": 0.5346778035163879,
+        "Word of God": 0.42737770080566406,
+        "Christian Bible": 0.3356900215148926,
+        "Biblical teachings": 0.4442432224750519
+      },
+      "word_count": 9420,
+      "most_similar_concept": "Scripture",
+      "max_similarity": 0.5346778035163879
+    },
+    "Synoptics": {
+      "corpus_name": "Synoptics",
+      "cultural_similarities": {
+        "Bible": 0.23185321688652039,
+        "Holy Bible": 0.34042081236839294,
+        "Scripture": 0.3929283916950226,
+        "Word of God": 0.28556448221206665,
+        "Christian Bible": 0.25317975878715515,
+        "Biblical teachings": 0.32665151357650757
+      },
+      "word_count": 95,
+      "most_similar_concept": "Scripture",
+      "max_similarity": 0.3929283916950226
+    },
+    "Paul": {
+      "corpus_name": "Paul",
+      "cultural_similarities": {
+        "Bible": 0.26029157638549805,
+        "Holy Bible": 0.29942476749420166,
+        "Scripture": 0.39890044927597046,
+        "Word of God": 0.3070502281188965,
+        "Christian Bible": 0.2949419617652893,
+        "Biblical teachings": 0.41995325684547424
+      },
+      "word_count": 508,
+      "most_similar_concept": "Biblical teachings",
+      "max_similarity": 0.41995325684547424
+    },
+    "Total_Bible": {
+      "corpus_name": "Total_Bible",
+      "cultural_similarities": {
+        "Bible": 0.42943739891052246,
+        "Holy Bible": 0.4815489947795868,
+        "Scripture": 0.582196831703186,
+        "Word of God": 0.48702967166900635,
+        "Christian Bible": 0.40671083331108093,
+        "Biblical teachings": 0.5205217003822327
+      },
+      "word_count": 17050,
+      "most_similar_concept": "Scripture",
+      "max_similarity": 0.582196831703186
+    }
+  },
+  "inter_corpus_similarities": {
+    "OT": {
+      "Synoptics": 0.42076680064201355,
+      "Paul": 0.44014233350753784,
+      "Total_Bible": 0.9447156190872192
+    },
+    "Synoptics": {
+      "OT": 0.42076680064201355,
+      "Paul": 0.47936999797821045,
+      "Total_Bible": 0.5174288153648376
+    },
+    "Paul": {
+      "OT": 0.44014233350753784,
+      "Synoptics": 0.47936999797821045,
+      "Total_Bible": 0.574964165687561
+    },
+    "Total_Bible": {
+      "OT": 0.9447156190872192,
+      "Synoptics": 0.5174288153648376,
+      "Paul": 0.574964165687561
+    }
+  },
+  "cultural_concepts": [
+    "Bible",
+    "Holy Bible",
+    "Scripture",
+    "Word of God",
+    "Christian Bible",
+    "Biblical teachings"
+  ]
+}
